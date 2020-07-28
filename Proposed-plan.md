@@ -8,13 +8,14 @@ This is the proposed plan for the wiki's contents. This file aims at helping con
 Project organization
 --------------------
 
-Team
+~~Team~~
+~~Places~~
+  - ~~haproxy.org~~
+  - ~~mailing list~~
+  - ~~discourse~~
+  - ~~github~~
 
-Places
-  - haproxy.org
-  - mailing list
-  - discourse
-  - github
+[handled here](Organization)
 
 Release cycle
   - development
