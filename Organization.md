@@ -78,7 +78,7 @@ The current list of committers is:
   - Christopher Faulet <cfaulet@haproxy.com>
   - William Lallemand <wlallemand@haproxy.org>
   - Olivier Houchard <cognet@ci0.org>
-  - Cyril Bonté <cyril.bonte@free.fr>
+  - Cyril BontÃ© <cyril.bonte@free.fr>
 
 ## Tools and services
 All these best practices involve a large number of efforts that cannot be carried by developers alone, and that will often surpass their skills in certain areas. For this reason, the project relies on a wide number of external tools and services, often proposed by the people managing them based on availability and preferences, sometimes based on generous life-time donations from some companies willing to contribute to the project.
@@ -106,8 +106,8 @@ The [haproxy organization](https://github.com/haproxy) on GitHub has one owner a
   - Willy Tarreau <w@1wt.eu> (owner, admin)
 
 GitHub's [issue tracker](https://github.com/haproxy/haproxy/issues/) is used to track [issues](https://github.com/haproxy/haproxy/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3A+bug%22+-label%3A%22status%3A+fixed%22), [feature requests](https://github.com/haproxy/haproxy/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3A+feature%22), and [development notes](https://github.com/haproxy/haproxy/issues?q=is%3Aissue+is%3Aopen+label%3A%22development+notes%22). This issue tracker is reasonably flexible, easy to use and forgiving, so it provides some long-term benefits at a limited extra cost. The issue tracker is operated and maintained in a clean state by the following volunteers who will (as time permits) classify issues, assign them to project members, close obsolete/incomplete/invalid ones, create new labels, ask for complements of information when questions are not clear, or sometimes try to reproduce an issue:
-  - Tim Düsterhus <tim@bastelstu.be>
-  - Jérôme Magnin <jerome@layaute.net>
+  - Tim DÃ¼sterhus <tim@bastelstu.be>
+  - JÃ©rÃ´me Magnin <jerome@layaute.net>
   - Lukas Tribus <lukas@ltri.eu>
 
 #### Continuous Integration
@@ -126,7 +126,7 @@ A code coverage suite, [Coverity](https://scan.coverity.com/projects/340), perio
 Google provides an [OSS-Fuzz platform](https://opensource.google/projects/oss-fuzz) that is used to stress some code areas that are not easily tested by humans or by regression testing. Some interfaces have to be explicitly written in order to expose some haproxy areas to this platform. Problem reports are publicly available for anyone to participate (based on haproxy project owners' request). This service is operated by the following persons:
   - David Korczynski <david@adalogics.com> (admin, operator)
   - Adam Korczynski <adam@adalogics.com> (admin, operator)
-  - Tim Düsterhus <tim@bastelstu.be> (operator)
+  - Tim DÃ¼sterhus <tim@bastelstu.be> (operator)
 
 #### Spelling
 A periodic check is run on the whole code and documentation for spelling mistakes based on GitHub Actions configured within the haproxy project repository itself. Based on the reports, patches are created and submitted to the mailing list, to be applied after a quick review. Usually the corrections are valid. This service is operated by the following people:
@@ -137,7 +137,7 @@ A number of tools have been created to help developers, to provide up to date co
 
 #### Documentation generator
 The up-to-date [documentation for all maintained versions](https://cbonte.github.io/haproxy-dconv/), a few unmaintained ones, as well as latest development snapshots, is processed daily by a documentation converter called [haproxy-dconv](https://github.com/cbonte/haproxy-dconv) which pretty-prints the documentation to render nicely in a web browser and make it easily navigable. This tool is operated by its author, who may be contacted if some parts do not render well or if for whatever reason the bot seems not to be running anymore :
-  - Cyril Bonté <cyril.bonte@free.fr> (owner, admin, operator)
+  - Cyril BontÃ© <cyril.bonte@free.fr> (owner, admin, operator)
 
 #### PR Bot
 History has shown that pull requests sent via GitHub almost always are of extremely poor quality and do not respect the coding style not contributing guide. They almost always require quite some extra processing and reviews, which adds too much burden on a small crew. Instead they are automatically closed after having been forwarded to the mailing list prefixed with `[PR]` where many more participants can see them and comment inline, and where a maintainer can easily pick the patch and clean it up before merging it. This is handled by an automated bot developed and operated by its author, who may be contacted in case the bot would not work anymore, resulting in pull requests remaining pending in the project:
@@ -162,9 +162,9 @@ Various people maintain packages or build recipes for various operating systems 
 | Debian 8+                              | all 1.6 to 2.2     | Vincent Bernat, Apollon Oikonomopoulos, Prach Pongpanich <team+haproxy@tracker.debian.org> | https://haproxy.debian.net/    https://packages.debian.org/haproxy |
 | Red Hat 6-8                            | 1.5, 1.8           | Ryan O'Hara <rohara@redhat.com>  | |
 | Fedora                                 | 32: 2.1<br/>33: 2.2| Ryan O'Hara <rohara@redhat.com>  | |
-| SuSE / OpenSuSE                        |                    | Marcus Rückert <darix@web.de>    | |
+| SuSE / OpenSuSE                        |                    | Marcus RÃ¼ckert <darix@web.de>    | |
 | Gentoo                                 | 1.8+               | Christian Ruppert <idl0r@gentoo.org> | https://packages.gentoo.org/packages/net-proxy/haproxy |
-| ArchLinux                              | 2.2                | Johannes Löthberg <johannes@kyriasis.com>, Christian Hesse <mail@eworm.de> | |
+| Arch Linux                              | 2.2                | Johannes LÃ¶thberg <johannes@kyriasis.com>, Christian Hesse <mail@eworm.de> | |
 | Alpine Linux                           | 2.2                | Natanael Copa <ncopa@alpinelinux.org> | https://pkgs.alpinelinux.org/package/edge/main/x86/haproxy |
 | OpenWRT                                | 18/06:1.8<br/>19/07:2.0<br/>master:2.2  | Christian Lachner <gladiac@gmail.com>, Thomas Heil <heil@terminal-consulting.de> | |
 | FreeBSD                                | 1.7+             | Dmitry Sivachenko <demon@FreeBSD.org> | |
